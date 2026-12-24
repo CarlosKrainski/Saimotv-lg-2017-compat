@@ -6,7 +6,7 @@ O app original abria numa tela azul, sem montar a interface. O problema não era
 
 ## Atualização 3.12.0 (24/12/2026)
 
-Nova versão oficial 3.12.0 adaptada para a LG 2017, pacote 3.12.1 (`SaimoTV-LG-webOS39-3.12.1.ipk`).
+Nova versão oficial 3.12.0 adaptada para a LG 2017, pacote 3.12.3 (`SaimoTV-LG-webOS39-3.12.3.ipk`), testado e funcionando na TV real em 24/12/2026.
 
 Novidades da 3.12.0:
 - Temas, Ao vivo em painéis: o tema pode montar a tela Ao vivo em caixas separadas (menu, categorias, canais, vídeo e programação), na ordem, na largura e nas cores que quiser. Assistindo um canal, aperte esquerda e a tela abre com o vídeo tocando na janela. No celular deitado, use o botão Canais.
