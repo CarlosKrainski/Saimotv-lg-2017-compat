@@ -4,6 +4,21 @@ Consegui fazer o player SaimoTV funcionar numa TV LG 32LJ600B, modelo 2017, com 
 
 O app original abria numa tela azul, sem montar a interface. O problema não era a TV estar "velha demais" para o player: era o motor do navegador dela, que não tem várias funções modernas que o app chama logo na abertura.
 
+## Atualização 3.12.0 (24/12/2026)
+
+Nova versão oficial 3.12.0 adaptada para a LG 2017, pacote 3.12.1 (`SaimoTV-LG-webOS39-3.12.1.ipk`).
+
+Novidades da 3.12.0:
+- Temas, Ao vivo em painéis: o tema pode montar a tela Ao vivo em caixas separadas (menu, categorias, canais, vídeo e programação), na ordem, na largura e nas cores que quiser. Assistindo um canal, aperte esquerda e a tela abre com o vídeo tocando na janela. No celular deitado, use o botão Canais.
+- Temas, fileiras: ordene por tipo, por gênero ou do seu jeito, e esconda as que não quiser.
+- Temas: capas deitadas usam a imagem deitada do título, e o botão "Pular abertura" também muda com o tema.
+- Janelas de sinopse e avisos têm sempre fundo sólido, para o texto ficar legível.
+- Roku: telas que apareciam vazias voltaram a mostrar o conteúdo.
+- Windows e Linux: temas agora mudam letras, foco, sons e vídeo de fundo; o Saimo Connect controla filmes e séries.
+- TVs Samsung e LG: a lista de fontes rola junto com o controle.
+- O logo do Saimo TV no menu ficou maior e sem a moldura escura na Roku, nas TVs Samsung e LG, no Windows e no Linux.
+- O guia de temas foi atualizado, com receitas prontas para copiar.
+
 ## O que foi corrigido
 
 - Polyfills carregados antes do app: `Symbol.for`, `Uint8Array.from`, `Object.assign`, `Array.from`, `NodeList.forEach`, `Promise.allSettled/finally`, `fetch` via XHR com timeout e abort, entre outros.
