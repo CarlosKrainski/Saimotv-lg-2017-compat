@@ -23,6 +23,12 @@ O aplicativo oficial usa recursos modernos da web que o motor antigo dessas TVs 
 
 > ✅ **Versão atual: 3.13.1** (baseada no SaimoTV oficial 3.13.0), **testada e confirmada funcionando na TV real pelo Carlos em 25/12/2026**.
 
+## 🤝 Projeto sem fins lucrativos
+
+Este é um **projeto sem fins lucrativos, feito como hobby, sem qualquer objetivo de ganhar dinheiro**. A adaptação é mantida apenas para ajudar quem tem uma TV LG de 2017 a continuar usando o SaimoTV, já que o aplicativo oficial não funciona mais nessas TVs. Não há cobrança, venda ou monetização de nenhum tipo neste repositório.
+
+**Cadência de atualização:** a cada nova versão oficial do SaimoTV, a versão adaptada para LG 2017 é preparada e publicada aqui **em 1 ou 2 dias após o lançamento oficial**, sempre testada na TV real antes da publicação.
+
 ## 🖥️ Compatibilidade
 
 | Item | Detalhe |
@@ -70,7 +76,6 @@ Na página do release, o arquivo fica na seção **Assets** (por exemplo, `Saimo
 | **3.13.1** | SaimoTV 3.13.0 | Correções de compatibilidade reaplicadas; testada e confirmada na TV real em 25/12/2026. |
 | 3.12.3 | SaimoTV 3.12.x | Versão anterior publicada neste repositório. |
 
-
 Todas as versões publicadas ficam disponíveis na página de [releases](https://github.com/CarlosKrainski/Saimotv-lg-2017-compat/releases).
 
 ## ⚠️ Aviso importante
@@ -91,6 +96,6 @@ Por favor, não peça lista de IPTV neste repositório — aqui só há o aplica
 
 <div align="center">
 
-*Projeto de compatibilidade mantido pela comunidade, sem afiliação oficial com a LG ou com os desenvolvedores do SaimoTV. Todas as marcas pertencem aos seus respectivos donos.*
+*Projeto de compatibilidade sem fins lucrativos, mantido pela comunidade, sem afiliação oficial com a LG ou com os desenvolvedores do SaimoTV. Todas as marcas pertencem aos seus respectivos donos.*
 
 </div>
