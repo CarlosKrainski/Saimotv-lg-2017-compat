@@ -68,8 +68,8 @@ Na página do release, o arquivo fica na seção **Assets** (por exemplo, `Saimo
 | Versão | Base oficial | Observações |
 | --- | --- | --- |
 | **3.13.1** | SaimoTV 3.13.0 | Correções de compatibilidade reaplicadas; testada e confirmada na TV real em 25/12/2026. |
-| 3.12.1 | SaimoTV 3.12.x | Versão anterior publicada neste repositório. |
-| 3.10.1 | SaimoTV 3.10.x | Versão anterior publicada neste repositório. |
+| 3.12.3 | SaimoTV 3.12.x | Versão anterior publicada neste repositório. |
+
 
 Todas as versões publicadas ficam disponíveis na página de [releases](https://github.com/CarlosKrainski/Saimotv-lg-2017-compat/releases).
 
